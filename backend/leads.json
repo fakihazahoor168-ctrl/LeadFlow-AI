@@ -1,0 +1,379 @@
+[
+  {
+    "id": "d5972072-1a86-4df5-ba29-4b411e9dd7de",
+    "name": "Ahmed Khan",
+    "email": "ahmed.khan@techdynamics.com",
+    "phone": "+92 300 1234567",
+    "company": "TechDynamics Ltd",
+    "jobTitle": "Chief Technology Officer",
+    "message": "We need an enterprise CRM solution for our 500-person sales team. We have a Q4 budget of 200000 dollars and want to implement within 3 months. Please contact us urgently.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:13:34.763Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "WARM",
+      "confidence": 50,
+      "reason": "AI qualification unavailable, defaulted to WARM.",
+      "suggestedResponse": "Hi Ahmed Khan, thank you for reaching out! We'll get back to you shortly."
+    },
+    "hubspotStatus": "failed"
+  },
+  {
+    "id": "74e543e9-c1be-4e78-b5e5-f9935614c298",
+    "name": "Sarah Williams",
+    "email": "sarah.cto@enterprise-corp.com",
+    "phone": "+1 555 987 6543",
+    "company": "Enterprise Corp",
+    "jobTitle": "CEO",
+    "message": "We are looking for an immediate enterprise solution. Budget is 500k. Need to implement next month.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:15:06.873Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "WARM",
+      "confidence": 50,
+      "reason": "AI qualification unavailable, defaulted to WARM.",
+      "suggestedResponse": "Hi Sarah Williams, thank you for reaching out! We'll get back to you shortly."
+    },
+    "hubspotStatus": "failed"
+  },
+  {
+    "id": "2f9a07a5-83ae-4f77-9b73-4e1727b78384",
+    "name": "James Rodriguez",
+    "email": "james@globaltech-enterprises.io",
+    "phone": "+1 212 555 0100",
+    "company": "Global Tech Enterprises",
+    "jobTitle": "VP of Sales",
+    "message": "We need to upgrade our entire CRM stack for 1200 sales reps. Budget approved at 800k. Board meeting in 2 weeks, need a demo ASAP.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:16:34.974Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 98,
+      "reason": "The lead is an executive decision-maker at an enterprise company with an approved $800k budget and an urgent 2-week timeline ahead of a board meeting.",
+      "suggestedResponse": "Hi James, thank you for reaching out—we would be glad to help Global Tech Enterprises modernize its CRM stack for your 1,200 sales reps. Given your upcoming board meeting and approved budget, I have prioritized your request for an expedited demo this week. Please let me know if you have 30 minutes available today or tomorrow so we can align on your requirements."
+    },
+    "hubspotId": "538760648424",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "54f98d66-4f1e-49fa-b383-bb644c9679f6",
+    "name": "Fatima Ali",
+    "email": "fatima@startup.io",
+    "phone": "",
+    "company": "StartupIO",
+    "jobTitle": "Intern",
+    "message": "Hi, I'm a student learning about CRM tools. Can I get a free demo?",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:17:09.034Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "COLD",
+      "confidence": 98,
+      "reason": "The lead is a student and intern inquiring strictly for educational purposes with no purchasing power or business intent.",
+      "suggestedResponse": "Hi Fatima, thanks for reaching out and for your interest in our platform! While our live demos are reserved for prospective business clients, you are welcome to explore our recorded product tours and knowledge base articles to learn more about our CRM. Best of luck with your studies!"
+    },
+    "hubspotId": "538806499009",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "f59db28a-7ab7-48a6-9d97-d5463f1569a1",
+    "name": "Michael Chen",
+    "email": "m.chen@midsize-co.com",
+    "phone": "+1 415 234 5678",
+    "company": "MidSize Co",
+    "jobTitle": "Sales Manager",
+    "message": "We're evaluating CRM solutions for a 50-person sales team. Looking at options and comparing prices.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:17:26.505Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "Michael holds a decision-making role as Sales Manager and has a concrete, high-value requirement evaluating CRM solutions for a 50-person sales team.",
+      "suggestedResponse": "Hi Michael, thanks for reaching out to us. I'd love to learn more about your 50-person sales team's specific requirements so we can provide a tailored demo and accurate pricing options. Do you have 15 minutes available later this week for a quick discovery call?"
+    },
+    "hubspotId": "538905161438",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "240a287e-afc1-4799-84d5-4b5d5b7ef7c4",
+    "name": "Hira",
+    "email": "hira12@gmail.com",
+    "phone": "0324565342",
+    "company": "Enterprise Tech Global",
+    "jobTitle": "Chief Technology Officer",
+    "message": "We have an urgent requirement for a CRM solution for 800 sales reps. Approved budget is $500,000. Need immediate demo this week",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:52:18.819Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 95,
+      "reason": "The lead holds a C-level decision-maker role (CTO), has a specific approved budget of $500,000, and expresses an urgent need for an enterprise-scale CRM deployment for 800 reps.",
+      "suggestedResponse": "Hi Hira, thank you for reaching out. I would be glad to arrange a tailored demo this week for you and the Enterprise Tech Global team to address your CRM requirements for 800 reps. Please let me know your availability tomorrow or Thursday so we can lock in a time."
+    },
+    "hubspotId": "538910603989",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "88b11e5c-a7dc-433e-a2c6-d1f2aa73d28c",
+    "name": "Sarah Williams",
+    "email": "sarah.cto@enterprise-tech.com",
+    "phone": "+1 555 123 4567",
+    "company": "Enterprise Tech Global",
+    "jobTitle": "Chief Technology Officer",
+    "message": "We have an urgent requirement for a CRM solution for 800 sales reps. Approved budget is ,000. Need immediate demo this week.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:55:16.395Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 98,
+      "reason": "Sarah is a C-level decision-maker with an urgent enterprise-level need for 800 sales reps, an approved budget, and a request for an immediate demo.",
+      "suggestedResponse": "Hi Sarah, thank you for reaching out. Given your urgent timeline and specific needs for 800 sales reps, I would be delighted to prioritize a tailored demo for your team this week. Please let me know your availability for a brief call, or feel free to book a time directly using my calendar link here."
+    },
+    "hubspotId": "538904724212",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "a15751c6-0c01-4551-b77c-eb2d6cfb06e3",
+    "name": "Hira",
+    "email": "hira12@gmail.com",
+    "phone": "0324565342",
+    "company": "Enterprise Tech Global",
+    "jobTitle": "Chief Technology Officer",
+    "message": "We have an urgent requirement for a CRM solution for 800 sales reps. Approved budget is $500,000. Need immediate demo this week.",
+    "source": "Web Form",
+    "createdAt": "2026-08-21T10:57:47.824Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 95,
+      "reason": "The lead is a C-level decision maker (CTO) at an enterprise company with a large scale (800 reps), an explicitly approved $500,000 budget, and high urgency requesting a demo this week.",
+      "suggestedResponse": "Hi Hira, thank you for reaching out. Given your urgent timeline and requirements for 800 sales reps, I have prioritized your request and would be glad to schedule a tailored demo for you this week. Please let me know your availability for a quick call, or feel free to select a time directly on my calendar [Link]."
+    },
+    "hubspotStatus": "failed"
+  },
+  {
+    "id": "812c6020-0c03-4398-8460-a78ab0b6259d",
+    "name": "Laiba",
+    "email": "Laiba123@gmail.com",
+    "phone": "03033456234",
+    "company": "welfare",
+    "jobTitle": "employee",
+    "message": "i want to collaborate",
+    "source": "Web Form",
+    "createdAt": "2026-08-22T07:13:32.704Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "COLD",
+      "confidence": 95,
+      "reason": "The lead submitted a personal Gmail address, a generic job title, and a vague message with no clear business requirement or purchasing intent.",
+      "suggestedResponse": "Hi Laiba, thank you for reaching out to us. Could you please share a bit more detail about your organization and what specific collaboration you have in mind? Once we have more context, we can point you toward the right resource or team member."
+    },
+    "hubspotId": "539252248309",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "2ee8cd09-f082-4f6d-90f6-94d76110cc3c",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "Hello, I am the VP of Sales at Apex Global. We have a $250k budget for a new CRM system. Please contact immediately.",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:30:10.046Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 95,
+      "reason": "The prospect explicitly identifies as a decision maker (VP of Sales at Apex Global) with an urgent need and a substantial $250k budget for a CRM system.",
+      "suggestedResponse": "Hello, thank you for reaching out. I would be delighted to discuss how our CRM solution can align with Apex Global's goals and fit within your $250k budget. What is the best phone number and time for us to connect today for a brief discovery call?"
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "7c9611d1-d841-4d98-814e-477622f22cbf",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "Hello, I am the VP of Sales at Apex Global. We have a $250k budget for a new CRM system. Please contact immediately.",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:32:43.216Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead identifies as a VP of Sales at an enterprise company with an immediate need and an explicit $250,000 budget for a CRM system.",
+      "suggestedResponse": "Hello, thank you for reaching out regarding your CRM evaluation at Apex Global. I would be glad to connect immediately to discuss your requirements and how we can best support your team within your $250k budget. Please let me know what time works best for a call today, or feel free to select a slot directly on my calendar."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "bf8d2a0c-0a3a-43d9-9037-46c2d44b9473",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: 7c9611d1-d841-4d98-814e-477622f22cbf Score: HOT (90% confidence) Reason: The lead identifies as a VP of Sales at an enterprise company with an immediate need and an",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:34:52.760Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead holds a key decision-maker role as VP of Sales at an enterprise company with an urgent, immediate business need.",
+      "suggestedResponse": "Thank you for reaching out to us. Given your immediate need and leadership role, I would love to prioritize a brief conversation to discuss how we can support your team's goals. What time works best for a quick 15-minute call this week?"
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "5d4a9cf8-9e7a-416b-9d05-f46683d36b52",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: bf8d2a0c-0a3a-43d9-9037-46c2d44b9473 Score: HOT (90% confidence) Reason: The lead holds a key decision-maker role as VP of Sales at an enterprise company with an urgent,",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:36:56.571Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is a key decision-maker (VP of Sales) at an enterprise company with an urgent business need.",
+      "suggestedResponse": "Thank you for reaching out. Given your urgent priorities as VP of Sales, I would love to schedule a brief 15-minute call to discuss how we can support your enterprise team right away. Please let me know if you have availability for a quick conversation later today or tomorrow."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "4b6ab30e-aff8-4cfd-a841-c39cddaa92b9",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: 5d4a9cf8-9e7a-416b-9d05-f46683d36b52 Score: HOT (90% confidence) Reason: The lead is a key decision-maker (VP of Sales) at an enterprise company with an urgent business",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:53:13.634Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is identified as a VP of Sales at an enterprise organization with an urgent business requirement.",
+      "suggestedResponse": "Hello, thank you for reaching out to us. Given your urgent business priorities as a VP of Sales, I would like to offer a quick 15-minute call today to discuss how we can support your goals. Please let me know what time works best for your schedule, or feel free to book directly on my calendar."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "7a814d83-87b0-410f-ae3b-a881975fa977",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: 4b6ab30e-aff8-4cfd-a841-c39cddaa92b9 Score: HOT (90% confidence) Reason: The lead is identified as a VP of Sales at an enterprise organization with an urgent business",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:53:50.908Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is identified as a VP of Sales at an enterprise organization with an urgent business need, fulfilling all criteria for a high-priority decision maker.",
+      "suggestedResponse": "Thank you for reaching out to us. Given your urgent priorities as VP of Sales, I would love to connect for a brief 15-minute call today to discuss how we can best support your enterprise goals. Please let me know what time works best for you, or feel free to select a slot directly on my calendar."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "c80c0750-ddb4-40f0-86c7-3f57acaa9981",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: 7a814d83-87b0-410f-ae3b-a881975fa977 Score: HOT (90% confidence) Reason: The lead is identified as a VP of Sales at an enterprise organization with an urgent business need",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:54:51.811Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is a VP of Sales at an enterprise organization with an urgent business need, fully satisfying the criteria for a decision maker with high intent.",
+      "suggestedResponse": "Hi there, thank you for reaching out. Given your urgent business needs, I'd love to schedule a quick call today or tomorrow to discuss how we can support your sales team. Please let me know a time that works best for you, or feel free to pick a slot directly on my calendar."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "bfd1659a-98f0-4c87-bb94-46184104179b",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: c80c0750-ddb4-40f0-86c7-3f57acaa9981 Score: HOT (90% confidence) Reason: The lead is a VP of Sales at an enterprise organization with an urgent business need, fully",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:55:53.072Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is a VP of Sales at an enterprise organization with an urgent business need.",
+      "suggestedResponse": "Thank you for reaching out to us. Given your role as VP of Sales and your urgent timeline, I would like to prioritize a conversation with our enterprise team. What does your availability look like today or tomorrow for a brief discovery call?"
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "efbece5d-6442-4ad8-a325-b5a076073d54",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: bfd1659a-98f0-4c87-bb94-46184104179b Score: HOT (90% confidence) Reason: The lead is a VP of Sales at an enterprise organization with an urgent business need. ⚡ This is a",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:56:52.043Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is a VP of Sales at an enterprise organization with an urgent business need, fulfilling the criteria for a decision maker with high intent.",
+      "suggestedResponse": "Hello! Thank you for reaching out to us. Given your urgent business priorities as a VP of Sales, I would love to connect for a brief call today to discuss how we can support your organization's goals. Please let me know what time works best for you, or feel free to share a link to your calendar."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  },
+  {
+    "id": "abacdd15-2690-43f6-9195-06bab626d13d",
+    "name": "lead.inquiry",
+    "email": "lead.inquiry@inbound-mail.com",
+    "phone": "",
+    "company": "",
+    "jobTitle": "",
+    "message": "🔴 HOT Lead Detected! Lead ID: efbece5d-6442-4ad8-a325-b5a076073d54 Score: HOT (90% confidence) Reason: The lead is a VP of Sales at an enterprise organization with an urgent business need, fulfilling",
+    "source": "Gmail",
+    "createdAt": "2026-08-22T07:57:52.085Z",
+    "status": "qualified",
+    "qualification": {
+      "score": "HOT",
+      "confidence": 90,
+      "reason": "The lead is a VP of Sales at an enterprise organization with an urgent business need.",
+      "suggestedResponse": "Thank you for reaching out to us. Given your immediate business priorities, I would love to schedule a quick 15-minute call today or tomorrow to discuss how we can support your sales goals. Please let me know what time works best for your schedule."
+    },
+    "hubspotId": "539270314689",
+    "hubspotStatus": "saved"
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "name": "Lead Automation — Gmail → AI Qualify → HubSpot → Notify",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [{ "mode": "everyMinute" }]
+        },
+        "filters": {
+          "labelIds": ["INBOX"],
+          "q": "subject:lead OR subject:inquiry OR subject:contact"
+        }
+      },
+      "id": "gmail-trigger",
+      "name": "Gmail — Watch Inbox",
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/webhook/lead",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{ "name": "Content-Type", "value": "application/json" }]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            { "name": "name", "value": "={{ $json.from?.split('<')[0]?.trim() || $json.from }}" },
+            { "name": "email", "value": "={{ $json.from?.match(/<(.+)>/)?.[1] || $json.from }}" },
+            { "name": "message", "value": "={{ $json.text || $json.snippet }}" },
+            { "name": "source", "value": "Gmail" }
+          ]
+        }
+      },
+      "id": "webhook-to-backend",
+      "name": "Send to Backend Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.score }}",
+              "operation": "equals",
+              "value2": "HOT"
+            }
+          ]
+        }
+      },
+      "id": "if-hot",
+      "name": "Is HOT Lead?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [760, 200]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.score }}",
+              "operation": "equals",
+              "value2": "WARM"
+            }
+          ]
+        }
+      },
+      "id": "if-warm",
+      "name": "Is WARM Lead?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [760, 400]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.SALES_EMAIL }}",
+        "subject": "🔴 HOT LEAD ALERT — Reply Immediately!",
+        "message": "=🔴 HOT Lead Detected!\n\nLead ID: {{ $json.leadId }}\nScore: {{ $json.score }} ({{ $json.confidence }}% confidence)\nReason: {{ $json.reason }}\n\n⚡ This is a HIGH-PRIORITY lead. Reply IMMEDIATELY!"
+      },
+      "id": "email-hot-alert",
+      "name": "🔴 Email Hot Alert to Sales",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [1040, 100]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.SALES_EMAIL }}",
+        "subject": "🟡 Warm Lead — Follow Up Soon",
+        "message": "=🟡 Warm Lead Received\n\nLead ID: {{ $json.leadId }}\nScore: {{ $json.score }} ({{ $json.confidence }}% confidence)\nReason: {{ $json.reason }}\n\nPlease follow up within 24 hours."
+      },
+      "id": "email-warm-notify",
+      "name": "🟡 Email Warm Notify to Sales",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [1040, 380]
+    },
+    {
+      "parameters": {
+        "operation": "create",
+        "resource": "note",
+        "additionalFields": {
+          "body": "=Lead scored as {{ $json.score }} ({{ $json.confidence }}% confidence).\n\nReason: {{ $json.reason }}\n\nProcessed by LeadFlow AI automatically."
+        }
+      },
+      "id": "hubspot-note",
+      "name": "Add HubSpot Note",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 2,
+      "position": [1040, 260]
+    }
+  ],
+  "connections": {
+    "Gmail — Watch Inbox": {
+      "main": [[{ "node": "Send to Backend Webhook", "type": "main", "index": 0 }]]
+    },
+    "Send to Backend Webhook": {
+      "main": [[
+        { "node": "Is HOT Lead?", "type": "main", "index": 0 },
+        { "node": "Is WARM Lead?", "type": "main", "index": 0 }
+      ]]
+    },
+    "Is HOT Lead?": {
+      "main": [
+        [{ "node": "🔴 Email Hot Alert to Sales", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "Is WARM Lead?": {
+      "main": [
+        [{ "node": "🟡 Email Warm Notify to Sales", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "🔴 Email Hot Alert to Sales": {
+      "main": [[{ "node": "Add HubSpot Note", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "versionId": "1",
+  "meta": {
+    "instanceId": "leadflow-ai"
+  }
+}
